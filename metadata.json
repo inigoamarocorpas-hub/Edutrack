@@ -1,0 +1,7 @@
+{
+  "name": "EduTrack",
+  "description": "A web application that mimics Livelox for school orienteering. It allows teachers to create events, upload maps, and live-follow students' simulated progress. It also provides post-event analysis with a replay feature to compare routes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
